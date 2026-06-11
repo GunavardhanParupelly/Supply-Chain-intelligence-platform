@@ -1,7 +1,11 @@
 # Project Sentinel
 A Supply Chain intelligence platform on Palantir Foundry
 
-<video src="gv_scm_video_2.mp4" width="100%" controls></video>
+## 🎥 Demo Walkthrough
+[**Click here to watch the Demo Walkthrough Video (with playback speed controls)**](gv_scm_video_2.mp4)
+
+[![Sentinel Dashboard](images/sentinel_dashboard.png)](gv_scm_video_2.mp4)
+
 
 ## 1. What Is Project Sentinel?
 Project Sentinel is a supply chain intelligence platform built on Palantir Foundry. It takes real e-commerce sales data (125,200 outbound orders across ~2,500 cities), simulates warehouse inventory, and builds a complete decision-support system around it — from risk detection to AI-assisted replenishment to closed-loop feedback.
