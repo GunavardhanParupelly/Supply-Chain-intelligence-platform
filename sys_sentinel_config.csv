@@ -1,0 +1,12 @@
+config_key,config_value,description
+delay_threshold_days,3.0,Threshold for rolling shipment delay risk
+service_level_z,1.65,Z-score for 95% service level
+weight_stockout_risk,0.45,Weight for stockout risk in composite score
+weight_delay_risk,0.30,Weight for shipment delay risk in composite score
+weight_demand_accel,0.25,Weight for demand acceleration signal
+accel_window_short,3,Window (days) for recent demand acceleration
+accel_window_long,7,Window (days) for historical demand baseline
+eoq_order_cost,50.0,Fixed cost per purchase order
+eoq_holding_cost,0.10,Annual holding cost as % of unit price
+critical_stock_threshold,200,Stock level to trigger CRITICAL alert
+expedite_stock_threshold,500,Stock level to trigger EXPEDITE alert
