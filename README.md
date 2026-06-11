@@ -2,9 +2,10 @@
 A Supply Chain intelligence platform on Palantir Foundry
 
 ## 🎥 Demo Walkthrough
-[**Click here to watch the Demo Walkthrough Video (with playback speed controls)**](gv_scm_video_2.mp4)
+[**Click here to watch the Demo Walkthrough Video (with playback speed controls)**](https://drive.google.com/file/d/1-GvzFoF2uHAT5Ub0MBQKhA7n1EiSGj1d/view?usp=sharing)
 
-[![Sentinel Dashboard](images/sentinel_dashboard.png)](gv_scm_video_2.mp4)
+[![Sentinel Dashboard](images/sentinel_dashboard.png)](https://drive.google.com/file/d/1-GvzFoF2uHAT5Ub0MBQKhA7n1EiSGj1d/view?usp=sharing)
+
 
 
 ## 1. What Is Project Sentinel?
